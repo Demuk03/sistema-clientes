@@ -1,0 +1,10 @@
+# Archivos que NO queremos subir al repositorio
+# Carpetas generadas al compilar
+bin/
+obj/
+# Configuracion local de Visual Studio
+.vs/
+# Configuracion personal del usuario
+*.user
+# Archivos con claves o contrasenas
+appsettings.Secret.json
