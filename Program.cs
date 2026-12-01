@@ -24,6 +24,13 @@ namespace SistemaClientes
             {
                 Console.WriteLine(c);
             }
+
+            // Buscamos clientes por nombre
+            Console.WriteLine("--- Busqueda: 'ana' ---");
+            foreach (var c in servicio.BuscarPorNombre("ana"))
+            {
+                Console.WriteLine(c);
+            }
         }
     }
 }

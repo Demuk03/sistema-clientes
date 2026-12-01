@@ -20,5 +20,20 @@ namespace SistemaClientes.Servicios
         {
             return _clientes;
         }
+
+        // Busqueda: devuelve los clientes cuyo nombre contiene el texto buscado
+        public List<Cliente> BuscarPorNombre(string texto)
+        {
+            var resultado = new List<Cliente>();
+            foreach (var c in _clientes)
+            {
+                // Comparamos sin distinguir mayusculas de minusculas
+                if (c.Nombre.ToLower().Contains(texto.ToLower()))
+                {
+                    resultado.Add(c);
+                }
+            }
+            return resultado;
+        }
     }
 }
