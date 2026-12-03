@@ -21,7 +21,7 @@ namespace SistemaClientes.Servicios
             return _clientes;
         }
 
-        // Busqueda: devuelve los clientes cuyo nombre contiene el texto buscado
+        // Devuelve los clientes cuyo nombre contiene el texto buscado (sin importar mayúsculas)
         public List<Cliente> BuscarPorNombre(string texto)
         {
             var resultado = new List<Cliente>();
