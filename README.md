@@ -12,6 +12,9 @@ de Ingenieria del Software (ITEC N 3 - Unidad 4).
 - Modelo/Cliente.cs ..... clase que representa a un cliente
 - Servicios/ ............ logica del sistema (alta, listado, busqueda)
 
+## Integrantes
+- Lisandro
+- LisBlan
 ## Colaboradores
 
 - Lisandro (Demuk03): creó el proyecto.
