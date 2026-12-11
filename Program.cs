@@ -10,6 +10,7 @@ namespace SistemaClientes
         static void Main(string[] args)
         {
             Console.WriteLine("=== Sistema de Gestion de Clientes ===");
+            Console.WriteLine("=== Sistema nuevo ===");
 
             // Creamos el servicio que administra los clientes
             var servicio = new ClienteService();
